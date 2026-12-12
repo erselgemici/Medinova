@@ -1,6 +1,6 @@
 # 🏥 Medinova - AI & ML Destekli Hastane Yönetim Sistemi
 
-Medinova, **.NET 8.0** ile geliştirilmiş; yapay zeka destekli analiz, makine öğrenimi ile gelecek tahmini ve otomatik e-posta bildirimleri sunan kapsamlı bir hastane randevu ve yönetim sistemidir.
+Medinova, **.NET Framework 4.8** ile geliştirilmiş; yapay zeka destekli analiz, makine öğrenimi ile gelecek tahmini ve otomatik e-posta bildirimleri sunan kapsamlı bir hastane randevu ve yönetim sistemidir.
 
 ## 🚀 Projenin Temel Özellikleri
 
@@ -30,8 +30,8 @@ Medinova, **.NET 8.0** ile geliştirilmiş; yapay zeka destekli analiz, makine �
 
 ## 🛠 Kullanılan Teknolojiler
 
-* **Framework:** ASP.NET Core MVC (.NET 8.0)
-* **Veri Erişimi:** Entity Framework Core (Db First)
+* **Framework:** ASP.NET MVC 5 (.NET Framework 4.8)
+* **Veri Erişimi:** Entity Framework 6 (Db First)
 * **Yapay Zeka:** Google Gemini
 * **Makine Öğrenimi:** ML.NET (SDCA Regression)
 * **Mesajlaşma:** System.Net.Mail (SMTP)
